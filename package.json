@@ -44,14 +44,8 @@
   "author": "David Kontrovitz",
   "license": "MIT",
   "engines": {
-    "node": ">=20",
+    "node": ">=22.18.0",
     "npm": ">=10"
-  },
-  "overrides": {
-    "serialize-javascript": "7.0.3"
-  },
-  "templateMeta": {
-    "overridesNote": "overrides patch known transitive vulnerabilities in webpack tooling; safe within same major; remove once upstream ranges are updated."
   },
   "dependencies": {
     "chalk": "4.1.2",
@@ -74,10 +68,10 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@graphql-codegen/cli": "6.3.1",
-    "@graphql-codegen/typescript": "5.0.10",
-    "@graphql-codegen/typescript-resolvers": "5.1.8",
-    "@graphql-tools/schema": "10.0.33",
+    "@graphql-codegen/cli": "8.0.0",
+    "@graphql-codegen/typescript": "7.0.2",
+    "@graphql-codegen/typescript-resolvers": "7.0.1",
+    "@graphql-tools/schema": "11.0.11",
     "@parcel/watcher": "2.6.0",
     "@types/chai": "4.3.11",
     "@types/chalk": "0.4.31",
@@ -92,7 +86,7 @@
     "@typescript-eslint/parser": "6.5.0",
     "chai": "4.3.10",
     "eslint": "8.57.1",
-    "mocha": "11.7.5",
+    "mocha": "12.0.3",
     "sinon": "21.0.1",
     "supertest": "7.1.1",
     "ts-node": "10.9.2",
